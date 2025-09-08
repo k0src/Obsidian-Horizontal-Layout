@@ -1,0 +1,10 @@
+{
+	"id": "horizontal-layout",
+	"name": "Horizontal Layout",
+	"version": "0.0.1",
+	"minAppVersion": "0.15.0",
+	"description": "Quickly arrange Markdown content horizontally.",
+	"author": "k0src",
+	"authorUrl": "https://github.com/k0src",
+	"isDesktopOnly": false
+}

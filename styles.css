@@ -1,0 +1,25 @@
+.layout-container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.layout-column {
+	flex: 1;
+	min-width: 0;
+}
+
+.layout-container.layout-gap-none {
+	gap: 0;
+}
+
+.layout-container.layout-gap-small {
+	gap: var(--size-4-2); /* 8px */
+}
+
+.layout-container.layout-gap-medium {
+	gap: var(--size-4-4); /* 16px */
+}
+
+.layout-container.layout-gap-large {
+	gap: var(--size-4-6); /* 24px */
+}
